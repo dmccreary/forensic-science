@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Remember (L1) — identify the characteristics used to compare handwriting samples.
 quality_score: 98
-image: /sims/handwriting-comparison/handwriting-comparison.png
+image: sims/handwriting-comparison/handwriting-comparison.png
 og:image: /sims/handwriting-comparison/handwriting-comparison.png
 twitter:image: /sims/handwriting-comparison/handwriting-comparison.png
 social:

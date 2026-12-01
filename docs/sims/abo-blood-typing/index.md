@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — interpret agglutination results to determine blood type.
 quality_score: 98
-image: /sims/abo-blood-typing/abo-blood-typing.png
+image: sims/abo-blood-typing/abo-blood-typing.png
 og:image: /sims/abo-blood-typing/abo-blood-typing.png
 twitter:image: /sims/abo-blood-typing/abo-blood-typing.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate random match probability using the product rule across multiple STR loci.
 quality_score: 98
-image: /sims/rmp-product-rule/rmp-product-rule.png
+image: sims/rmp-product-rule/rmp-product-rule.png
 og:image: /sims/rmp-product-rule/rmp-product-rule.png
 twitter:image: /sims/rmp-product-rule/rmp-product-rule.png
 social:

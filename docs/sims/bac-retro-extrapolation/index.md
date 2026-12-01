@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate BAC with the Widmark formula and perform a retro-extrapolation.
 quality_score: 98
-image: /sims/bac-retro-extrapolation/bac-retro-extrapolation.png
+image: sims/bac-retro-extrapolation/bac-retro-extrapolation.png
 og:image: /sims/bac-retro-extrapolation/bac-retro-extrapolation.png
 twitter:image: /sims/bac-retro-extrapolation/bac-retro-extrapolation.png
 social:

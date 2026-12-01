@@ -1,7 +1,7 @@
 ---
 title: "The CSI Effect: When TV Science Meets Real Science"
 description: "Maya, a crime-drama fan turned lab intern, discovers that real forensic science is slower, more rigorous, and more powerful than anything on television."
-image: /stories/csi-effect/cover.png
+image: stories/csi-effect/cover.png
 og:image: /stories/csi-effect/cover.png
 twitter:image: /stories/csi-effect/cover.png
 social:

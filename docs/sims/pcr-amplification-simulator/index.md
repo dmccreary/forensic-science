@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the three steps of PCR by tracing what happens to the DNA at each stage.
 quality_score: 98
-image: /sims/pcr-amplification-simulator/pcr-amplification-simulator.png
+image: sims/pcr-amplification-simulator/pcr-amplification-simulator.png
 og:image: /sims/pcr-amplification-simulator/pcr-amplification-simulator.png
 twitter:image: /sims/pcr-amplification-simulator/pcr-amplification-simulator.png
 social:

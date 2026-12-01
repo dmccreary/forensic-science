@@ -1,7 +1,7 @@
 ---
 title: "The Bullet Whisperer: Calvin Goddard and the Birth of Forensic Ballistics"
 description: "How Army physician Calvin Goddard transformed firearms identification from courtroom guesswork into rigorous science — one rifling striation at a time."
-image: /stories/calvin-goddard/cover.png
+image: stories/calvin-goddard/cover.png
 og:image: /stories/calvin-goddard/cover.png
 twitter:image: /stories/calvin-goddard/cover.png
 social:

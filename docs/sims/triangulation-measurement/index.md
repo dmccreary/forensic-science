@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate triangulation distances to record an evidence item's position on a scaled sketch.
 quality_score: 98
-image: /sims/triangulation-measurement/triangulation-measurement.png
+image: sims/triangulation-measurement/triangulation-measurement.png
 og:image: /sims/triangulation-measurement/triangulation-measurement.png
 twitter:image: /sims/triangulation-measurement/triangulation-measurement.png
 social:

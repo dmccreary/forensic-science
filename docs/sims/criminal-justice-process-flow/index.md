@@ -4,7 +4,7 @@ description: Step through the criminal justice process from crime scene to verdi
 status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the sequence of stages in the criminal justice process and where forensic evidence and constitutional protections apply.
-image: /sims/criminal-justice-process-flow/criminal-justice-process-flow.png
+image: sims/criminal-justice-process-flow/criminal-justice-process-flow.png
 og:image: /sims/criminal-justice-process-flow/criminal-justice-process-flow.png
 twitter:image: /sims/criminal-justice-process-flow/criminal-justice-process-flow.png
 social:

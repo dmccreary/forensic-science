@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — use CDR and tower data to reconstruct device movement.
 quality_score: 98
-image: /sims/cdr-tower-triangulation/cdr-tower-triangulation.png
+image: sims/cdr-tower-triangulation/cdr-tower-triangulation.png
 og:image: /sims/cdr-tower-triangulation/cdr-tower-triangulation.png
 twitter:image: /sims/cdr-tower-triangulation/cdr-tower-triangulation.png
 social:

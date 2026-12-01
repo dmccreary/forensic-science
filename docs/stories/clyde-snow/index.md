@@ -1,7 +1,7 @@
 ---
 title: "Clyde Snow: The Bones Never Lie"
 description: "How forensic anthropologist Clyde Snow used skeletal science to document atrocities, train a generation of investigators, and give names back to Argentina's disappeared."
-image: /stories/clyde-snow/cover.png
+image: stories/clyde-snow/cover.png
 og:image: /stories/clyde-snow/cover.png
 twitter:image: /stories/clyde-snow/cover.png
 social:

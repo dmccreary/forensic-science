@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — interpret Becke line movement to compare refractive indices.
 quality_score: 98
-image: /sims/becke-line-test/becke-line-test.png
+image: sims/becke-line-test/becke-line-test.png
 og:image: /sims/becke-line-test/becke-line-test.png
 twitter:image: /sims/becke-line-test/becke-line-test.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — apply EXIF metadata recovery to extract timestamps and GPS coordinates and construct an event timeline.
 quality_score: 98
-image: /sims/metadata-timeline-builder/metadata-timeline-builder.png
+image: sims/metadata-timeline-builder/metadata-timeline-builder.png
 og:image: /sims/metadata-timeline-builder/metadata-timeline-builder.png
 twitter:image: /sims/metadata-timeline-builder/metadata-timeline-builder.png
 social:

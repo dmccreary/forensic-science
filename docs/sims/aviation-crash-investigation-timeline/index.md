@@ -4,7 +4,7 @@ description: Remember (Bloom L1) landmark aircraft accident investigations and t
 status: built
 library: vis-timeline
 bloom_level: Remember (L1) — identify landmark aircraft accident investigations and the forensic advance each produced.
-image: /sims/aviation-crash-investigation-timeline/aviation-crash-investigation-timeline.png
+image: sims/aviation-crash-investigation-timeline/aviation-crash-investigation-timeline.png
 og:image: /sims/aviation-crash-investigation-timeline/aviation-crash-investigation-timeline.png
 twitter:image: /sims/aviation-crash-investigation-timeline/aviation-crash-investigation-timeline.png
 social:

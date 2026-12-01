@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — select a development technique by matching it to substrate porosity.
 quality_score: 98
-image: /sims/latent-print-development/latent-print-development.png
+image: sims/latent-print-development/latent-print-development.png
 og:image: /sims/latent-print-development/latent-print-development.png
 twitter:image: /sims/latent-print-development/latent-print-development.png
 social:

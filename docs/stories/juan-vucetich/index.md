@@ -1,7 +1,7 @@
 ---
 title: The Fingerprint That Changed Everything
 description: How Juan Vucetich — a Croatian-born Argentine police official — invented the world's first practical fingerprint classification system and solved the first criminal case ever cracked by a fingerprint.
-image: /stories/juan-vucetich/cover.png
+image: stories/juan-vucetich/cover.png
 og:image: /stories/juan-vucetich/cover.png
 twitter:image: /stories/juan-vucetich/cover.png
 social:

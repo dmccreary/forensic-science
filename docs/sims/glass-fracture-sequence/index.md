@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — apply the fracture-sequencing rule to determine impact order.
 quality_score: 98
-image: /sims/glass-fracture-sequence/glass-fracture-sequence.png
+image: sims/glass-fracture-sequence/glass-fracture-sequence.png
 og:image: /sims/glass-fracture-sequence/glass-fracture-sequence.png
 twitter:image: /sims/glass-fracture-sequence/glass-fracture-sequence.png
 social:

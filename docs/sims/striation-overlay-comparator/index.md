@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — align and score toolmark striations to identify or exclude a suspect tool.
 quality_score: 90
-image: /sims/striation-overlay-comparator/striation-overlay-comparator.png
+image: sims/striation-overlay-comparator/striation-overlay-comparator.png
 og:image: /sims/striation-overlay-comparator/striation-overlay-comparator.png
 twitter:image: /sims/striation-overlay-comparator/striation-overlay-comparator.png
 social:

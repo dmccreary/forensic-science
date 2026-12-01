@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — plot EXIF GPS points over time and test whether the timeline contradicts a claimed alibi.
 quality_score: 90
-image: /sims/exif-map-plot/exif-map-plot.png
+image: sims/exif-map-plot/exif-map-plot.png
 og:image: /sims/exif-map-plot/exif-map-plot.png
 twitter:image: /sims/exif-map-plot/exif-map-plot.png
 social:

@@ -4,7 +4,7 @@ description: Compare how the Frye and Daubert standards evaluate the same scient
 status: built
 library: p5.js
 bloom_level: Analyze (L4) — compare and contrast how the Frye and Daubert standards evaluate the same scientific evidence.
-image: /sims/daubert-frye-decision-workflow/daubert-frye-decision-workflow.png
+image: sims/daubert-frye-decision-workflow/daubert-frye-decision-workflow.png
 og:image: /sims/daubert-frye-decision-workflow/daubert-frye-decision-workflow.png
 twitter:image: /sims/daubert-frye-decision-workflow/daubert-frye-decision-workflow.png
 social:

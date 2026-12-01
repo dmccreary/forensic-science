@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain how TLC separates ink dye components and interpret a result as matching or non-matching.
 quality_score: 98
-image: /sims/tlc-ink-separation/tlc-ink-separation.png
+image: sims/tlc-ink-separation/tlc-ink-separation.png
 og:image: /sims/tlc-ink-separation/tlc-ink-separation.png
 twitter:image: /sims/tlc-ink-separation/tlc-ink-separation.png
 social:

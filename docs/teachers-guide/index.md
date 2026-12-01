@@ -854,4 +854,4 @@ theme throughout.
 
 ## Forensic Science Products
 
-[Forensic Science Products](teachers-guide/products.md)
+[Forensic Science Products](products.md)

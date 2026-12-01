@@ -1,7 +1,7 @@
 ---
 title: Every Contact Leaves a Trace
 description: How Edmond Locard — working in a cramped Lyon attic — transformed dust, fibers, and microscopic debris into the founding principle of modern forensic science.
-image: /stories/edmond-locard/cover.png
+image: stories/edmond-locard/cover.png
 og:image: /stories/edmond-locard/cover.png
 twitter:image: /stories/edmond-locard/cover.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "The Magistrate Who Listened to Flies"
 description: "Song Ci, a 13th-century Chinese official, revolutionized investigation by insisting on evidence over assumption — and wrote the world's first forensic-science manual."
-image: /stories/song-ci/cover.png
+image: stories/song-ci/cover.png
 og:image: /stories/song-ci/cover.png
 twitter:image: /stories/song-ci/cover.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — compare a questioned soil sample to reference samples across multiple properties simultaneously.
 quality_score: 98
-image: /sims/soil-analysis-dashboard/soil-analysis-dashboard.png
+image: sims/soil-analysis-dashboard/soil-analysis-dashboard.png
 og:image: /sims/soil-analysis-dashboard/soil-analysis-dashboard.png
 twitter:image: /sims/soil-analysis-dashboard/soil-analysis-dashboard.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Barcode in Your Blood — Sir Alec Jeffreys and DNA Fingerprinting
 description: How a British geneticist's 1984 eureka moment created DNA fingerprinting — and its first criminal use freed an innocent man before convicting the guilty one.
-image: /stories/alec-jeffreys/cover.png
+image: stories/alec-jeffreys/cover.png
 og:image: /stories/alec-jeffreys/cover.png
 twitter:image: /stories/alec-jeffreys/cover.png
 social:

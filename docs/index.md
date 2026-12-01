@@ -4,6 +4,8 @@ description: A rigorous, laboratory-intensive intelligent textbook on forensic s
 image: img/cover.png
 og:image: img/cover.png
 twitter:image: img/cover.png
+social:
+   cards: false
 hide:
   - toc
 ---

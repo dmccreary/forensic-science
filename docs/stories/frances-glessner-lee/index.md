@@ -1,7 +1,7 @@
 ---
 title: Truth in a Nutshell — Frances Glessner Lee and the Science of Seeing
 description: How a wealthy Chicago heiress barred from higher education built, with her own hands and fortune, the miniature crime scenes that taught a generation of detectives to observe before they conclude.
-image: /stories/frances-glessner-lee/cover.png
+image: stories/frances-glessner-lee/cover.png
 og:image: /stories/frances-glessner-lee/cover.png
 twitter:image: /stories/frances-glessner-lee/cover.png
 social:

@@ -4,7 +4,7 @@ description: Understand (Bloom L2) the chain of custody by stepping through each
 status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the chain of custody and the documentation required at each transfer.
-image: /sims/chain-of-custody-flow/chain-of-custody-flow.png
+image: sims/chain-of-custody-flow/chain-of-custody-flow.png
 og:image: /sims/chain-of-custody-flow/chain-of-custody-flow.png
 twitter:image: /sims/chain-of-custody-flow/chain-of-custody-flow.png
 social:

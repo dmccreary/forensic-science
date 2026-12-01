@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Remember (L1) — identify the stages of the facial-recognition pipeline and the error source at each.
 quality_score: 98
-image: /sims/facial-recognition-pipeline/facial-recognition-pipeline.png
+image: sims/facial-recognition-pipeline/facial-recognition-pipeline.png
 og:image: /sims/facial-recognition-pipeline/facial-recognition-pipeline.png
 twitter:image: /sims/facial-recognition-pipeline/facial-recognition-pipeline.png
 social:

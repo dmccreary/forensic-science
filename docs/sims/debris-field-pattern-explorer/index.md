@@ -4,7 +4,7 @@ description: Apply (Bloom L3) the reading of an aircraft debris field to disting
 status: built
 library: p5.js
 bloom_level: Apply (L3) — interpret a debris field to distinguish an in-flight breakup from an intact ground impact.
-image: /sims/debris-field-pattern-explorer/debris-field-pattern-explorer.png
+image: sims/debris-field-pattern-explorer/debris-field-pattern-explorer.png
 og:image: /sims/debris-field-pattern-explorer/debris-field-pattern-explorer.png
 twitter:image: /sims/debris-field-pattern-explorer/debris-field-pattern-explorer.png
 social:

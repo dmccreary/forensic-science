@@ -1,7 +1,7 @@
 ---
 title: The Poison Hunter — Mathieu Orfila and the Birth of Forensic Toxicology
 description: How Mathieu Orfila, a young physician from Menorca, transformed arsenic from the perfect undetectable poison into a measurable substance that science could expose in a court of law.
-image: /stories/mathieu-orfila/cover.png
+image: stories/mathieu-orfila/cover.png
 og:image: /stories/mathieu-orfila/cover.png
 twitter:image: /stories/mathieu-orfila/cover.png
 social:

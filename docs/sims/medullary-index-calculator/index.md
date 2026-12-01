@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate the medullary index and apply the interpretation rule to classify a hair.
 quality_score: 98
-image: /sims/medullary-index-calculator/medullary-index-calculator.png
+image: sims/medullary-index-calculator/medullary-index-calculator.png
 og:image: /sims/medullary-index-calculator/medullary-index-calculator.png
 twitter:image: /sims/medullary-index-calculator/medullary-index-calculator.png
 social:

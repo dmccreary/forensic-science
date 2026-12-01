@@ -4,7 +4,7 @@ description: Apply (Bloom L3) the Locard Exchange Principle to predict and verif
 status: built
 library: p5.js
 bloom_level: Apply (L3) — predict and verify what trace evidence transfers when two objects make physical contact.
-image: /sims/locard-exchange-visualizer/locard-exchange-visualizer.png
+image: sims/locard-exchange-visualizer/locard-exchange-visualizer.png
 og:image: /sims/locard-exchange-visualizer/locard-exchange-visualizer.png
 twitter:image: /sims/locard-exchange-visualizer/locard-exchange-visualizer.png
 social:

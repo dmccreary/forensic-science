@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — locate and classify minutiae and interpret a ranked AFIS candidate list.
 quality_score: 90
-image: /sims/minutiae-tagging-canvas/minutiae-tagging-canvas.png
+image: sims/minutiae-tagging-canvas/minutiae-tagging-canvas.png
 og:image: /sims/minutiae-tagging-canvas/minutiae-tagging-canvas.png
 twitter:image: /sims/minutiae-tagging-canvas/minutiae-tagging-canvas.png
 social:

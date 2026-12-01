@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Remember (L1) — identify the fingerprint pattern families and subtypes by their defining features.
 quality_score: 98
-image: /sims/fingerprint-pattern-explorer/fingerprint-pattern-explorer.png
+image: sims/fingerprint-pattern-explorer/fingerprint-pattern-explorer.png
 og:image: /sims/fingerprint-pattern-explorer/fingerprint-pattern-explorer.png
 twitter:image: /sims/fingerprint-pattern-explorer/fingerprint-pattern-explorer.png
 social:

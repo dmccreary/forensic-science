@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — match retention time and fragmentation pattern to confirm an unknown's identity.
 quality_score: 90
-image: /sims/gcms-peak-match/gcms-peak-match.png
+image: sims/gcms-peak-match/gcms-peak-match.png
 og:image: /sims/gcms-peak-match/gcms-peak-match.png
 twitter:image: /sims/gcms-peak-match/gcms-peak-match.png
 social:

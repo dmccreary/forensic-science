@@ -4,7 +4,7 @@ description: Apply (Bloom L3) evidence-packaging rules by selecting the correct 
 status: built
 library: p5.js
 bloom_level: Apply (L3) — select the correct packaging material for a given evidence item.
-image: /sims/evidence-packaging-guide/evidence-packaging-guide.png
+image: sims/evidence-packaging-guide/evidence-packaging-guide.png
 og:image: /sims/evidence-packaging-guide/evidence-packaging-guide.png
 twitter:image: /sims/evidence-packaging-guide/evidence-packaging-guide.png
 social:

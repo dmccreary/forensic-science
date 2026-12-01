@@ -5,7 +5,7 @@ status: built
 library: JavaScript (Web Crypto)
 bloom_level: Apply (L3) — compute and compare MD5 and SHA-256 digests and demonstrate the avalanche effect.
 quality_score: 90
-image: /sims/live-hash-tamper-detector/live-hash-tamper-detector.png
+image: sims/live-hash-tamper-detector/live-hash-tamper-detector.png
 og:image: /sims/live-hash-tamper-detector/live-hash-tamper-detector.png
 twitter:image: /sims/live-hash-tamper-detector/live-hash-tamper-detector.png
 social:

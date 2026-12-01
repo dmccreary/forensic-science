@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Remember (L1) — identify the evidence produced at each ballistic phase.
 quality_score: 98
-image: /sims/ballistic-pathway/ballistic-pathway.png
+image: sims/ballistic-pathway/ballistic-pathway.png
 og:image: /sims/ballistic-pathway/ballistic-pathway.png
 twitter:image: /sims/ballistic-pathway/ballistic-pathway.png
 social:

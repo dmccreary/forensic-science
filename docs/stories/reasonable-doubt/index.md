@@ -1,7 +1,7 @@
 ---
 title: "Reasonable Doubt — When the Science Was Wrong"
 description: "A fictional forensic analyst reopens a decades-old case and discovers that overstated microscopic hair testimony helped convict an innocent man — then fights to correct it."
-image: /stories/reasonable-doubt/cover.png
+image: stories/reasonable-doubt/cover.png
 og:image: /stories/reasonable-doubt/cover.png
 twitter:image: /stories/reasonable-doubt/cover.png
 social:

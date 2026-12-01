@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — locate a fire's point of origin and flag multiple origins as an arson indicator.
 quality_score: 90
-image: /sims/burn-pattern-origin-explorer/burn-pattern-origin-explorer.png
+image: sims/burn-pattern-origin-explorer/burn-pattern-origin-explorer.png
 og:image: /sims/burn-pattern-origin-explorer/burn-pattern-origin-explorer.png
 twitter:image: /sims/burn-pattern-origin-explorer/burn-pattern-origin-explorer.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — compare STR peak sets across CODIS loci to include or exclude a suspect.
 quality_score: 90
-image: /sims/str-electropherogram-comparison/str-electropherogram-comparison.png
+image: sims/str-electropherogram-comparison/str-electropherogram-comparison.png
 og:image: /sims/str-electropherogram-comparison/str-electropherogram-comparison.png
 twitter:image: /sims/str-electropherogram-comparison/str-electropherogram-comparison.png
 social:

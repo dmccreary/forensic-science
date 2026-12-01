@@ -4,7 +4,7 @@ description: Understand (Bloom L2) the sequence of an aircraft accident investig
 status: built
 library: p5.js
 bloom_level: Understand (L2) — describe the sequence of an aircraft accident investigation from notification to probable-cause determination.
-image: /sims/ntsb-investigation-workflow/ntsb-investigation-workflow.png
+image: sims/ntsb-investigation-workflow/ntsb-investigation-workflow.png
 og:image: /sims/ntsb-investigation-workflow/ntsb-investigation-workflow.png
 twitter:image: /sims/ntsb-investigation-workflow/ntsb-investigation-workflow.png
 social:

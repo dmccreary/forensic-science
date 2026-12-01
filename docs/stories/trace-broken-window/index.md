@@ -1,7 +1,7 @@
 ---
 title: "Trace and the Broken Window: A Mystery of Glass and Science"
 description: "When a classroom window shatters during recess, everyone blames Sam — until Trace the raccoon detective arrives to follow the evidence and teach the scientific method."
-image: /stories/trace-broken-window/cover.png
+image: stories/trace-broken-window/cover.png
 og:image: /stories/trace-broken-window/cover.png
 twitter:image: /stories/trace-broken-window/cover.png
 social:

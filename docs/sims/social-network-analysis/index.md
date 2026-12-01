@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Analyze (L4) — identify hub nodes, broker nodes, and communication clusters in a social network graph.
 quality_score: 98
-image: /sims/social-network-analysis/social-network-analysis.png
+image: sims/social-network-analysis/social-network-analysis.png
 og:image: /sims/social-network-analysis/social-network-analysis.png
 twitter:image: /sims/social-network-analysis/social-network-analysis.png
 social:

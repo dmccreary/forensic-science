@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain how AFIS encodes minutiae and generates a candidate list for examiner review.
 quality_score: 98
-image: /sims/afis-search-workflow/afis-search-workflow.png
+image: sims/afis-search-workflow/afis-search-workflow.png
 og:image: /sims/afis-search-workflow/afis-search-workflow.png
 twitter:image: /sims/afis-search-workflow/afis-search-workflow.png
 social:

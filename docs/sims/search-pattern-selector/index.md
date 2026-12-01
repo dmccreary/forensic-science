@@ -4,7 +4,7 @@ description: Apply (Bloom L3) crime-scene search-pattern rules by selecting a se
 status: built
 library: p5.js
 bloom_level: Apply (L3) — select the appropriate search pattern for a given scene description.
-image: /sims/search-pattern-selector/search-pattern-selector.png
+image: sims/search-pattern-selector/search-pattern-selector.png
 og:image: /sims/search-pattern-selector/search-pattern-selector.png
 twitter:image: /sims/search-pattern-selector/search-pattern-selector.png
 social:

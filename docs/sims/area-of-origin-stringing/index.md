@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — determine the 3D area of origin from stain direction and angle data.
 quality_score: 98
-image: /sims/area-of-origin-stringing/area-of-origin-stringing.png
+image: sims/area-of-origin-stringing/area-of-origin-stringing.png
 og:image: /sims/area-of-origin-stringing/area-of-origin-stringing.png
 twitter:image: /sims/area-of-origin-stringing/area-of-origin-stringing.png
 social:

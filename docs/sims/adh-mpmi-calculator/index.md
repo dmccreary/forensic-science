@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate minimum post-mortem interval from accumulated degree hours.
 quality_score: 98
-image: /sims/adh-mpmi-calculator/adh-mpmi-calculator.png
+image: sims/adh-mpmi-calculator/adh-mpmi-calculator.png
 og:image: /sims/adh-mpmi-calculator/adh-mpmi-calculator.png
 twitter:image: /sims/adh-mpmi-calculator/adh-mpmi-calculator.png
 social:

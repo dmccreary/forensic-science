@@ -4,7 +4,7 @@ description: Explore an interactive timeline of key milestones in forensic scien
 status: built
 library: vis-timeline
 bloom_level: Remember (L1) — identify and recall key milestones in forensic science history.
-image: /sims/forensic-science-history-timeline/forensic-science-history-timeline.png
+image: sims/forensic-science-history-timeline/forensic-science-history-timeline.png
 og:image: /sims/forensic-science-history-timeline/forensic-science-history-timeline.png
 twitter:image: /sims/forensic-science-history-timeline/forensic-science-history-timeline.png
 social:

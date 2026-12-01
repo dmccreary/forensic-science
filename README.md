@@ -72,11 +72,11 @@ mkdocs build
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+This site builds and deploys automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main`, using
+[Zensical](https://github.com/zensical/zensical) (the Rust-based successor
+to MkDocs from the Material for MkDocs team). No manual deploy step is
+needed — `mkdocs gh-deploy` is no longer used.
 
 ### Using the Textbook
 

@@ -1,7 +1,7 @@
 ---
 title: The Blood That Tells the Truth — Karl Landsteiner's Discovery
 description: How a quiet Viennese physician asked why some transfusions killed, mixed blood samples on a simple grid, and divided humanity into groups that save lives — and solve crimes.
-image: /stories/karl-landsteiner/cover.png
+image: stories/karl-landsteiner/cover.png
 og:image: /stories/karl-landsteiner/cover.png
 twitter:image: /stories/karl-landsteiner/cover.png
 social:

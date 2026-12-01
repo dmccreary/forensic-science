@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the ADME pathway and what happens at each stage.
 quality_score: 98
-image: /sims/adme-pathway/adme-pathway.png
+image: sims/adme-pathway/adme-pathway.png
 og:image: /sims/adme-pathway/adme-pathway.png
 twitter:image: /sims/adme-pathway/adme-pathway.png
 social:

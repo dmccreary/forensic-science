@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — calculate the angle of impact from bloodstain width and length.
 quality_score: 98
-image: /sims/angle-of-impact-calculator/angle-of-impact-calculator.png
+image: sims/angle-of-impact-calculator/angle-of-impact-calculator.png
 og:image: /sims/angle-of-impact-calculator/angle-of-impact-calculator.png
 twitter:image: /sims/angle-of-impact-calculator/angle-of-impact-calculator.png
 social:

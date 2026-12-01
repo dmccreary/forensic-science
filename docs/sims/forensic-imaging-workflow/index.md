@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the imaging workflow and how hash comparison verifies integrity.
 quality_score: 98
-image: /sims/forensic-imaging-workflow/forensic-imaging-workflow.png
+image: sims/forensic-imaging-workflow/forensic-imaging-workflow.png
 og:image: /sims/forensic-imaging-workflow/forensic-imaging-workflow.png
 twitter:image: /sims/forensic-imaging-workflow/forensic-imaging-workflow.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Understand (L2) — explain the SPME-to-GC-MS accelerant analysis workflow.
 quality_score: 98
-image: /sims/headspace-spme-workflow/headspace-spme-workflow.png
+image: sims/headspace-spme-workflow/headspace-spme-workflow.png
 og:image: /sims/headspace-spme-workflow/headspace-spme-workflow.png
 twitter:image: /sims/headspace-spme-workflow/headspace-spme-workflow.png
 social:

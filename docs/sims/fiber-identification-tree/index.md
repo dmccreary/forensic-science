@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Apply (L3) — apply a multi-step identification protocol to classify an unknown fiber.
 quality_score: 98
-image: /sims/fiber-identification-tree/fiber-identification-tree.png
+image: sims/fiber-identification-tree/fiber-identification-tree.png
 og:image: /sims/fiber-identification-tree/fiber-identification-tree.png
 twitter:image: /sims/fiber-identification-tree/fiber-identification-tree.png
 social:

@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Evaluate (L5) — judge which stains warrant confirmatory testing and reason about false positives.
 quality_score: 90
-image: /sims/presumptive-test-decision-tool/presumptive-test-decision-tool.png
+image: sims/presumptive-test-decision-tool/presumptive-test-decision-tool.png
 og:image: /sims/presumptive-test-decision-tool/presumptive-test-decision-tool.png
 twitter:image: /sims/presumptive-test-decision-tool/presumptive-test-decision-tool.png
 social:

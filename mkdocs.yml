@@ -8,17 +8,16 @@ site_description: 'An interactive intelligent textbook on forensic science techn
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/forensic-science/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:title, og:description, og:image,
-# og:type, og:url, and twitter:* meta tags on every page using each page's
-# frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
-# media previews — works without `pip install "mkdocs-material[imaging]"`.
-# If the `social` plugin below is ever enabled, the same hook also rewrites
-# its auto-generated `/assets/images/social/...` URLs to point at the
-# declared cover image. Verify the result with `bk-check-social-cover`.
+# Hooks — MkDocs-only (Zensical never loads `hooks:`).
+# Social-preview tags (og:image/twitter:image) used to come from
+# `plugins/social_override.py` here; that logic now lives in
+# `overrides/main.html` (theme.custom_dir below) so it works on both
+# builders from one source of truth. Verify with `bk-check-social-cover`.
+# The one hook kept is a MkDocs-only guard that warns on `mkdocs serve`
+# (this book is built/deployed with Zensical; MkDocs doesn't rewrite
+# relative <iframe src> paths, so MicroSims look broken there).
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -240,6 +239,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
@@ -312,18 +313,10 @@ extra_css:
 
 # Exclude prompt scratch files and TODOs from build/search/sitemap
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
-  **/cover-image-prompt.md
-  img/cover-image-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   img/mascot/character-sheet.md
   **/TODO.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
 
 # Extra
 extra:

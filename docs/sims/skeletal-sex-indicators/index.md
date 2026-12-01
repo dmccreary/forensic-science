@@ -5,7 +5,7 @@ status: built
 library: p5.js
 bloom_level: Remember (L1) — identify the pelvic and cranial features used to estimate biological sex.
 quality_score: 98
-image: /sims/skeletal-sex-indicators/skeletal-sex-indicators.png
+image: sims/skeletal-sex-indicators/skeletal-sex-indicators.png
 og:image: /sims/skeletal-sex-indicators/skeletal-sex-indicators.png
 twitter:image: /sims/skeletal-sex-indicators/skeletal-sex-indicators.png
 social:
