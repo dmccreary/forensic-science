@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/forensic-science/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -15,7 +16,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/forensic-science
 
 ## Overview
 
-This is an open-source, AI-assisted intelligent textbook on forensic science designed for high school students in grades 9–12. Built using MkDocs with the Material theme, it integrates a validated learning graph of 278 interconnected concepts, 38 browser-based interactive MicroSims, chapter quizzes, an annotated glossary, and a pedagogical mascot — Trace the Raccoon — who guides students through the material.
+This is an open-source, AI-assisted intelligent textbook on forensic science designed for high school students in grades 9–12. Built using MkDocs with the Material theme (this project also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it integrates a validated learning graph of 278 interconnected concepts, 38 browser-based interactive MicroSims, chapter quizzes, an annotated glossary, and a pedagogical mascot — Trace the Raccoon — who guides students through the material.
 
 The course spans 19 chapters across six thematic modules: forensic infrastructure and legal principles, physical and microscopic trace evidence, biological evidence and biochemistry, chemical and biomolecular analysis, anatomical and ecological analysis, and digital/technological forensics (facial recognition, cell phone analytics, social media OSINT, and aviation crash investigation). Every chapter is organized around the authentic casework methodologies used by practicing forensic scientists, crime scene investigators, and digital forensics specialists.
 
@@ -51,7 +52,8 @@ cd forensic-science
 This project uses MkDocs with the Material theme:
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Build and Serve Locally
@@ -60,6 +62,7 @@ Serve locally with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000/forensic-science/`
@@ -68,6 +71,7 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 ### Deploy to GitHub Pages
@@ -158,6 +162,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** — Network visualization library powering the learning graph viewer
 - **[p5.js](https://p5js.org/)** — Creative coding library from NYU ITP, used in interactive MicroSims
 - **[Python](https://www.python.org/)** community — Data processing and analysis tools
